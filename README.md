@@ -29,6 +29,9 @@ Kannada-English-CodeMixed-Language-Analysis/
 ├── README.md
 └── requirements.txt
 ```
+## Development Notes
+
+This project explores multilingual text processing and Kannada-English code-mixed language analysis using NLP techniques.
 
 ## How to Run
 1. Clone this repository.
