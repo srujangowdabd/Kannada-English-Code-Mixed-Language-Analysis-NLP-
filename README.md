@@ -20,6 +20,10 @@ This project focuses on analyzing Kannada-English code-mixed text using Natural 
 ## Dataset
 DravidianCodeMix Dataset – A collection of code-mixed text containing multiple Dravidian languages and English.
 
+## Development
+
+This repository is maintained to explore Kannada-English code-mixed language processing using NLP techniques.
+
 ## Project Structure
 ```text
 Kannada-English-CodeMixed-Language-Analysis/
