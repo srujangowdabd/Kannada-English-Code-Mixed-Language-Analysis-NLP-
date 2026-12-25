@@ -18,7 +18,7 @@ This project focuses on analyzing Kannada-English code-mixed text using Natural 
 - Scikit-learn
 
 ## Dataset
-DravidianCodeMix Dataset – A collection of code-mixed text containing multiple Dravidian languages and English.
+DravidianCodeMix Dataset  A collection of code-mixed text containing multiple Dravidian languages and English.
 
 ## Development
 
